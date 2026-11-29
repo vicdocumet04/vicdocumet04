@@ -19,7 +19,7 @@ Excel (Power Query, pivot tables, dashboards) · Power Automate
 Coming soon: data analysis projects using public datasets.
 
 ### 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/victordocumet
+[LinkedIn](https://www.linkedin.com/in/victordocumet)
 
 ---
 
