@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Victor 👋 | Hola, soy Víctor
 
-<!--
-**vicdocumet04/vicdocumet04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Industrial Engineer** based in Lima, Peru 🇵🇪, transitioning into **Data Analytics**.
 
-Here are some ideas to get you started:
+I have nearly 20 years of experience in operations: leading teams, managing high-volume
+processes and building Excel dashboards and Power Automate flows that cut manual work.
+Now I'm turning that experience into data skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Currently learning
+- Python (Harvard CS50P)
+- SQL (PostgreSQL)
+- Data visualization (Tableau Public)
+- Statistics for data analysis
+
+### 💼 Tools I already use
+Excel (Power Query, pivot tables, dashboards) · Power Automate
+
+### 📂 Projects
+Coming soon: data analysis projects using public datasets.
+
+### 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/victordocumet
+
+---
+
+🇪🇸 *Ingeniero industrial con casi 20 años en operaciones, en transición hacia el análisis de datos. Abierto a proyectos freelance.*
