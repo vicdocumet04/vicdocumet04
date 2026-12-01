@@ -16,8 +16,8 @@ Now I'm turning that experience into data skills.
 Excel (Power Query, pivot tables, dashboards) · Power Automate
 
 ### 📂 Projects
-Coming soon: data analysis projects using public datasets.
-
+- 🌎 [Earthquakes in Peru (1960–2025)](https://github.com/vicdocumet04/peru-earthquakes-analysis): Exploratory analysis of 24,281 earthquakes from the IGP catalog using Excel (Power Query, PivotTables) and Tableau Public.
+  
 ### 📫 Contact
 [LinkedIn](https://www.linkedin.com/in/victordocumet)
 
